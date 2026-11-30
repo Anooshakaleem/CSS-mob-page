@@ -1,0 +1,191 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+ html,body{
+    scroll-behavior: smooth;
+    
+}
+
+ 
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    padding: 20px;
+    font-family: "Roboto";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background:rgba(128, 128, 128, 0.189);
+    z-index: 10000;
+}
+
+
+.logo{
+    font-weight: bolder;
+    font-size: 35px;
+    text-transform: uppercase;
+    text-decoration: overline;
+    text-shadow: 0 0 3px;
+    margin-left: 0;
+    font-style: oblique;
+}
+.logo span{
+    color: rgb(198, 19, 49);
+}
+#nav-bar{
+    word-spacing: 60px;
+}
+#nav-bar a {
+   
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease-in;
+}
+#nav-bar a:hover{
+    cursor: pointer;
+    text-decoration: double underline;
+    transform: scale(1.1);
+
+}
+#ham{
+    display: none;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* /////////////////////////////////////////////////////////////////////HERO SECTION // */
+.hero{
+    background-image: url(https://static.vecteezy.com/system/resources/previews/036/102/638/non_2x/abstract-red-and-black-design-background-with-minimal-round-wave-shape-and-shining-glitter-copy-space-gradient-background-concept-vector.jpg);
+    /* background-position: overlay; */
+    /* background-repeat: no-repeat; */
+    background-image: cover; 
+    color: white;
+    display: flex;
+    
+    padding: 30px;
+    
+}
+.hero-text{
+    padding: 20px;
+    margin-top: 150px;
+    width: 50%;
+
+}
+.hero-text h1{
+    font-size: 60px;
+    margin-bottom: 70px;
+    line-break: auto;
+    text-shadow: 0 0 7px;
+    font-style: italic;text-transform: uppercase;
+}
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+button{
+    border: 2px solid rgba(112, 11, 11, 0.812);
+    border-radius: 8px;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+    color: white;
+    row-gap: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn{
+    background: transparent;
+
+}
+.btn-low{
+    background: rgb(171, 48, 48)
+}
+.btn:hover{
+    background-color: rgb(171, 48, 48);
+    box-shadow: 2px 2px 5px rgb(171, 48, 48);
+    transform: translate Y(1.8);
+}
+.btn-low:hover{
+    transform: translate Y(1.8);
+    box-shadow: 2px 2px 5px rgb(171, 48, 48);
+}
+.mob{
+    width: 50%;
+    animation: float , 0.2 ease-in-out infinite;
+    transition: 0.3s;
+    margin-top: 50px;
+}
+
+.mob:hover{
+    transform: scale(1.1);
+}
+
+/* about section//////////////////////////////////////// */
+ 
+/* about///////////////////////////////////////////////// */
+.sec{padding:80px 80px}.white{background:#fff}.dark{background:#111;color:#fff;;}
+.sec h2{font-size:50px;margin-bottom:10px; text-align:center;  } .sec h2 span{color:rgb(171, 48, 48)}
+.sub{text-align:center;color:#4f4b4b;margin-bottom:40px;font-size:25px}
+.flex{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:25px}
+.about-img{width:60%;max-width:100%;transition:0.4s}.about-img:hover{transform:scale(1.09)}
+.item{display:flex;gap:10px;margin-bottom:20px;transition:0.3s}.item:hover{transform:translateX(10px)}
+.item i{background:#e8f5e9;color:rgb(171, 48, 48);width:50px;height:50px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:0.3s}
+.item:hover i{background:rgb(171, 48, 48);color:#fff}
+
+/* FACTS BACKGROUND PICTURE */
+.facts{background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo6E46umUcW479lmPPZHt40atIoqEfkCu41bPFlAwyBA&s=10');background-size:cover;background-attachment:fixed;color:#fff;text-align:center;padding:80px 20px}
+.facts-row{justify-content:center;gap:120px;margin-top:50px}.facts h1{font-size:80px;color:rgb(171, 48, 48);margin:20px 0}.facts i{font-size:50px;color:rgb(171, 48, 48)}
+.facts h2{font-size:50px;margin-bottom:80px; text-align:center; }
+/* ULLAM SECTION BACKGROUND */
+.ullam{background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRov0tckwSvRIpkIt97NPR5aM1Kbn4w_rcyXZnH1uPDBg&s=10');background-size:cover;background-attachment:fixed;color:#fff;text-align:center;padding:90px 20px}
+.ullam h2{font-size:50px;margin-bottom:10px; text-align:center;  }
+.ullam p {text-align:center;color:white;margin-bottom:40px;font-size:25px}
+/* GALLERY */
+.gallery{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:30px}
+.gallery img{width:160px;height:160px;object-fit:cover;border-radius:20px;transition:0.4s;clip-path:polygon(25% 0%,75% 0%,100% 25%,100% 75%,75% 100%,25% 100%,0% 75%,0% 25%)}
+.gallery img:hover{transform:scale(1.15) rotate(3deg);box-shadow:0 10px 20px rgba(0,0,0,0.3)}
+
+/* CONTACT */
+.contact{background:#111;color:#fff;padding:60px 40px}.contact form{flex:1;display:flex;flex-direction:column;gap:15px;max-width:500px}.contact input,.contact textarea{padding:12px;background:transparent;border:none;border-bottom:1px solid #444;color:#fff;outline:none;transition:0.3s}.contact input:focus,.contact textarea:focus{border-bottom:1px solid #5cb85c}
+.contact-box{background:#fff;color:#222;padding:30px;border-radius:10px;min-width:300px;transition:0.3s}.contact-box:hover{transform:translateY(-5px)}
+.copy{text-align:center;margin-top:40px;color:#777;border-top:1px solid #333;padding-top:15px;font-size:13px}.copy span{color:rgb(171, 48, 48)}
+
+
+
+
+
+
+/* MEDIA QUERIES - RESPONSIVE */
+@media(max-width:900px){
+#ham{display:block}
+nav{display:none;position:fixed;top:54px;left:0;width:100%;background:#222;flex-direction:column;padding:20px;gap:15px}
+nav.show{display:flex}
+.hero,.sec,.contact{padding:30px 20px;flex-direction:column;text-align:center}
+.hero-text h1{font-size:30px}
+.float{width:220px}
+.facts-row{flex-direction:column;gap:30px}
+.about-img{width:300px}
+}
+.float {
+    animation: floating 2s ease-in-out infinite;
+}
+
+.about-img {
+    animation: floating 2s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { tranform: translateY(-20px); }
+    100% { tranform: translateY(0px); }
+}

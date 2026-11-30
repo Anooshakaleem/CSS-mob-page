@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Mobile Store Assignment</title>
+<!-- //////GOOGLE LINKS/ -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    
+
+</head>
+
+<body>
+<!--////////////////////////////// HEADER /////////////////////////////////////////// -->
+   <header>
+    <div class="logo">
+        NOSHI <span> Store</span>
+    </div>
+     <nav id="nav-bar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact"> Contact</a>
+     </nav>
+     <button id="ham">☰</button>
+   </header>
+
+   <!-- ////////////////////////////////HERO //////////////////////////////////////////// -->
+    <section  id="#home" class="hero">
+        <div class="hero-text">
+            <h1> noshi store <br>landing page</h1>
+            <p>Stepping into the mobile shop, visitors are immediately greeted by bright LED displays showcasing rows of sleek, modern smartphones. Along the walls, vibrant racks hold colorful phone cases, wireless earbuds, and tangled-free charging cables. At the back counter, a technician carefully works under a magnifying lamp, bringing cracked screens and faulty batteries back to life. The constant hum of customer inquiries, notification chimes, and friendly negotiations 
+                makes the shop a lively hub of everyday technology.</p>
+                <button class="btn">Download the App</button>
+                <button class="btn-low"> Discover More</button>
+        </div>
+        <img class="mob" src="./images/3cbb8732-dacb-4501-b784-3a73cc62e893_removalai_preview (1).png" alt="mobile">
+    </section>
+
+
+    <!-- ////////////////////////////////////about section////////////////////// -->
+    <section id="about" class="sec white">
+<h2>DEBITIS, <span>IPSUM</span></h2>
+<p class="sub">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, blanditiis?</p>
+<div class="flex">
+<img class="about-img" src="./images/2.jfif" alt="phones">
+<div class="points">
+<div class="item"><i class="fa-solid fa-user"></i><div><b>Consectetur Adipiscing</b><p>Lorem ipsum dolor sit amet.</p></div></div>
+<div class="item"><i class="fa-solid fa-rotate"></i><div><b>Ullam Recusandae</b><p>Lorem ipsum dolor sit.</p></div></div>
+<div class="item"><i class="fa-solid fa-bell"></i><div><b>Consectetur Adipiscing</b><p>Lorem ipsum dolor sit amet.</p></div></div>
+<div class="item"><i class="fa-solid fa-wifi"></i><div><b>Responsive Design</b><p>Made with flex & media query.</p></div></div>
+</div>
+</div>
+</section>
+
+
+
+<!-- fact//////////////////////////////// -->
+<section class="facts">
+<h2>SOME FACTS ABOUT US</h2>
+<div class="flex facts-row">
+<div><i class="fa-solid fa-cloud-arrow-down"></i><h1>765</h1><p>DOWNLOADS</p></div>
+<div><i class="fa-solid fa-heart"></i><h1>985</h1><p>PEOPLE RATED 5</p></div>
+<div><i class="fa-brands fa-twitter"></i><h1>940</h1><p>FOLLOWERS</p></div>
+</div>
+</section>
+
+
+
+<!-- dark /////////////////////////// -->
+<section class="sec dark">
+<h2>DEBITIS, IPSUM</h2>
+<div class="flex">
+<img src="https://www.pakmobizone.pk/wp-content/uploads/2021/10/Apple-iphone-13-Pink-2.png" style="width: 50%;" class="float" alt="mobile">
+<div><p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.  quo odi</p><br>
+<button class="btn">Download the App</button><button class="btn light">Discover more</button>
+</div>
+</div>
+</section>
+
+
+<!-- ullam section///////////////////////////// -->
+<section class="ullam">
+<h2>ULLAM RECUS ILLO</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis illo quis distinctio.</p>
+<button class="btn" style="margin-top:20px">Discover more</button>
+</section>
+
+
+
+
+
+
+<!-- gallery section////////////////////////////////// -->
+<section id="gallery" class="sec white">
+<h2><i class="fa-solid fa-camera"></i> GALLERY</h2>
+<div class="gallery">
+<img src="https://picsum.photos/id/1015/200/200">
+<img src="https://picsum.photos/id/1016/200/200">
+<img src="https://picsum.photos/id/1025/200/200">
+<img src="https://picsum.photos/id/1035/200/200">
+<img src="https://picsum.photos/id/1040/200/200">
+<img src="https://picsum.photos/id/1060/200/200">
+</div>
+</section>
+
+
+
+<!-- contact section //////////////////// -->
+<section id="contact" class="contact">
+<div class="flex">
+<form><h3>Send us a message</h3><input placeholder="Name"><input placeholder="Email"><input placeholder="Subject"><textarea placeholder="Message"></textarea><button class="btn">Send Message</button></form>
+<div class="contact-box"><h3>Contact us</h3><p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p><p><i class="fa-solid fa-phone"></i> +92-3111111111</p><p><i class="fa-solid fa-envelope"></i> areesha@smit.com</p></div>
+</div>
+<p class="copy">created by <span>Anoosha Kaleem</span> | all rights reserved</p>
+</section>
+
+<script>
+document.getElementById('ham').onclick = () => {
+document.getElementById('nav').classList.toggle('show')
+}
+</script>
+
+</body>
+</html>
